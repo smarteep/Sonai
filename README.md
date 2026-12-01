@@ -4,7 +4,7 @@
   </a>
 </p>
 
-# Ollama
+# Sonai
 
 Start building with open models. Access the latest releases locally or in the cloud with complete privacy.
 
